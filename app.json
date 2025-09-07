@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Conversation Coach",
+    "slug": "conversation-coach",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FF6B6B"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B6B"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
